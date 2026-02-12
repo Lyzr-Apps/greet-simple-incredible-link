@@ -1,0 +1,22 @@
+{
+  "agent_name": "Greeting Agent",
+  "agent_id": "698dddf118710d9bfc49ab8d",
+  "description": "Generates warm, personalized greetings based on user's name and current time of day. Responds conversationally with friendly, welcoming messages",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "greeting": "string",
+      "timeOfDay": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "greeting": "The personalized greeting message",
+      "timeOfDay": "The time of day classification",
+      "timestamp": "ISO 8601 timestamp when the greeting was generated"
+    }
+  }
+}

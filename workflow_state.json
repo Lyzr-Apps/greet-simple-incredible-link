@@ -1,0 +1,62 @@
+{
+  "workflow": {
+    "name": "Greeting Application",
+    "description": "Single agent workflow that generates warm, personalized greetings based on user's name and current time of day",
+    "pattern": "single_agent",
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Input",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "greeting_agent",
+        "type": "Agent",
+        "label": "Greeting Agent",
+        "nodeCategory": "agent"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Greeting Output",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "greeting_agent"
+      },
+      {
+        "source": "greeting_agent",
+        "target": "output_node"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "698dddf118710d9bfc49ab8d",
+      "name": "Greeting Agent",
+      "description": "Generates warm, personalized greetings based on user's name and current time of day. Responds conversationally with friendly, welcoming messages",
+      "role": "Friendly Greeting Specialist",
+      "provider": "OpenAI",
+      "model": "gpt-4o",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "response_schema_file": "response_schemas/greeting_agent_response.json",
+      "capabilities": {
+        "text": true,
+        "image_output": false,
+        "voice": false,
+        "file_output": false
+      },
+      "tools": [],
+      "knowledge_bases": []
+    }
+  ],
+  "knowledge_bases": [],
+  "schedules": [],
+  "created_at": "2026-02-12T00:00:00Z",
+  "updated_at": "2026-02-12T00:00:00Z"
+}
